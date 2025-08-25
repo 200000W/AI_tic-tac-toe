@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe Master</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">Tic-Tac-Toe Master</h1>
+            <p class="subtitle">Challenge the AI and Test Your Skills</p>
+        </header>
+
+        <main class="game-area">
+            <!-- Game Controls -->
+            <div class="controls">
+                <div class="control-group">
+                    <label>First Player:</label>
+                    <select id="starter">
+                        <option value="human">You (X)</option>
+                        <option value="ai">AI (O)</option>
+                    </select>
+                </div>
+
+                <div class="control-group">
+                    <label>AI Level:</label>
+                    <select id="difficulty">
+                        <option value="easy">Easy</option>
+                        <option value="medium">Medium</option>
+                        <option value="hard">Hard</option>
+                        <option value="unbeatable">Unbeatable</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Game Status -->
+            <div class="status" id="gameStatus">
+                Ready to play!
+            </div>
+
+            <!-- Game Board -->
+            <div class="board-container">
+                <div class="board" id="gameBoard">
+                    <button class="cell" data-index="0"></button>
+                    <button class="cell" data-index="1"></button>
+                    <button class="cell" data-index="2"></button>
+                    <button class="cell" data-index="3"></button>
+                    <button class="cell" data-index="4"></button>
+                    <button class="cell" data-index="5"></button>
+                    <button class="cell" data-index="6"></button>
+                    <button class="cell" data-index="7"></button>
+                    <button class="cell" data-index="8"></button>
+                </div>
+            </div>
+
+            <!-- Game Actions -->
+            <div class="actions">
+                <button id="newGame" class="btn primary">New Game</button>
+                <button id="resetStats" class="btn secondary">Reset Stats</button>
+            </div>
+        </main>
+
+        <!-- Statistics -->
+        <div class="stats-section">
+            <h2>Battle Record</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-value" id="humanWins">0</div>
+                    <div class="stat-label">Your Wins</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="aiWins">0</div>
+                    <div class="stat-label">AI Wins</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="draws">0</div>
+                    <div class="stat-label">Draws</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="winRate">0%</div>
+                    <div class="stat-label">Win Rate</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="creator-info">
+                <span class="creator-name">Mr Z</span>
+                <span class="creator-statement">Crafting clean, smart code with creative precision</span>
+            </div>
+            <div class="footer-links">
+                <a href="https://github.com/200000W" target="_blank" rel="noopener noreferrer" class="github-link">
+                    <span class="link-icon">⚡</span>
+                    <span>GitHub</span>
+                </a>
+            </div>
+        </div>
+        <div class="footer-secondary">
+            <span class="secondary-name">Muthukumaran V</span>
+            <span class="build-note">Built with Vanilla JavaScript</span>
+        </div>
+    </footer>
+
+    <script src="ai.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
